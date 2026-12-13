@@ -32,6 +32,7 @@ export default [
 			'build/',
 			'.svelte-kit/',
 			'.wrangler/',
+			'.cloudflare/',
 			'dist/',
 			'package/',
 			'static/docs/',

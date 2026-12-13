@@ -14,7 +14,6 @@ export default defineConfig({
 			adapter: adapter()
 		})
 	],
-	build: { minify: 'esbuild' },
 	ssr: { noExternal: 'maplibre-gl' },
 	server: { fs: { allow: ['./dist'] }, host: true },
 	optimizeDeps: { include: ['maplibre-gl'] }

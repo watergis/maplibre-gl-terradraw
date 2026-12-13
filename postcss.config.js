@@ -9,8 +9,6 @@ export default {
 			optimizeSvgEncode: true
 			// maxSize: 14
 		}),
-		cssnano({
-			preset: 'default'
-		})
+		cssnano()
 	]
 };

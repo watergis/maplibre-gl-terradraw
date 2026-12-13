@@ -31,3 +31,4 @@ vite.config.ts.timestamp-*
 /coverage
 .wrangler
 launch.json
+/.cloudflare

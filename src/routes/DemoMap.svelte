@@ -394,8 +394,6 @@
 					PageOrientation: PageOrientation.Landscape,
 					Format: Format.PNG,
 					DPI: DPI[96],
-					Crosshair: true,
-					PrintableArea: true,
 					Local: 'en'
 				});
 				map.addControl(exportControl, 'bottom-right');

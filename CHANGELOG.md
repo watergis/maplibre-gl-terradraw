@@ -1,5 +1,11 @@
 # @watergis/maplibre-gl-terradraw
 
+## 1.17.1
+
+### Patch Changes
+
+- 61fbd91: chore: upgrade cssnano to v10 to minify the distributed CSS (`dist/maplibre-gl-terradraw.css`).
+
 ## 1.17.0
 
 ### Minor Changes

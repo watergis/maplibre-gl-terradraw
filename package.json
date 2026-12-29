@@ -87,7 +87,7 @@
 		"prettier": "^3.9.9",
 		"prettier-plugin-svelte": "^4.1.1",
 		"publint": "^0.3.25",
-		"sass": "^1.105.1",
+		"sass": "^2.0.0",
 		"sass-embedded": "^1.105.1",
 		"serve": "^14.2.6",
 		"shiki": "^4.5.0",
